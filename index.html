@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aromar Fragrâncias — velas aromáticas veganas inspiradas no oceano para transformar seu espaço em um ambiente aconchegante." />
+  <meta name="theme-color" content="#071825" />
+  <title>Aromar Fragrâncias | Velas Aromáticas Veganas</title>
+
+  <meta property="og:title" content="Aromar Fragrâncias | Velas Aromáticas Veganas" />
+  <meta property="og:description" content="Velas veganas artesanais inspiradas no oceano. 100% artesanais, envio pro Brasil." />
+  <meta property="og:type" content="website" />
+  <meta name="format-detection" content="telephone=no" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Aromar Fragrâncias",
+      "description": "Velas aromáticas veganas inspiradas no oceano, 100% artesanais.",
+      "sameAs": ["https://instagram.com/aromar_fragrancias"]
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <canvas id="emberCanvas" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="light-leak light-one" aria-hidden="true"></div>
+  <div class="light-leak light-two" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="#inicio" aria-label="Ir para o início">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" role="img">
+          <!-- Wave icon -->
+          <path d="M6 28 C10 20, 14 24, 18 20 C22 16, 26 24, 30 20 C34 16, 38 24, 42 20 L42 34 C38 38, 34 34, 30 34 C26 34, 22 38, 18 34 C14 30, 10 34, 6 34 Z" />
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>Aromar</strong>
+        <small>Fragrâncias</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" aria-label="Menu principal">
+      <a href="#colecoes">Coleções</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#compra">Como comprar</a>
+      <a href="#ritual">Ritual</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio">
+      <div class="hero-copy reveal">
+        <span class="eyebrow">
+          <span class="pulse-dot"></span>
+          Velas aromáticas veganas
+        </span>
+
+        <h1>
+          O oceano dentro
+          <span class="gradient-text">do seu lar.</span>
+        </h1>
+
+        <p class="hero-text">
+          Velas veganas feitas à mão, inspiradas no mar. Cada fragrância é uma lembrança: aroma de brisa,
+          sal e aconchego que transforma qualquer ambiente em um ritual sensorial único.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary magnetic" data-whatsapp="Quero conhecer as velas aromáticas da Aromar Fragrâncias" href="#contato">
+            Comprar pelo WhatsApp
+            <span>↗</span>
+          </a>
+          <a class="btn btn-secondary magnetic" href="#colecoes">
+            Ver coleções
+          </a>
+        </div>
+
+        <div class="hero-badges" aria-label="Facilidades de compra">
+          <span>Atendimento pelo WhatsApp</span>
+          <span>Kits para presente</span>
+          <span>Envio pro Brasil</span>
+        </div>
+
+        <div class="hero-metrics" aria-label="Diferenciais da marca">
+          <div>
+            <strong>Veganas</strong>
+            <span>cera 100% vegetal</span>
+          </div>
+          <div>
+            <strong>Artesanais</strong>
+            <span>feitas à mão</span>
+          </div>
+          <div>
+            <strong>Marítimas</strong>
+            <span>inspiradas no oceano</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-stage reveal delay-1" aria-label="Vela aromática em destaque">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <article class="candle-showcase tilt-card">
+          <span class="showcase-kicker">Coleção assinatura</span>
+          <div class="candle-scene" aria-hidden="true">
+            <div class="smoke smoke-a"></div>
+            <div class="smoke smoke-b"></div>
+            <div class="flame">
+              <span class="flame-core"></span>
+            </div>
+            <div class="wick"></div>
+            <div class="wax-glow"></div>
+            <div class="candle-jar">
+              <div class="jar-shine"></div>
+              <div class="jar-label">
+                <strong>Aromar</strong>
+                <span>Mar · Brisa</span>
+              </div>
+            </div>
+            <div class="saucer"></div>
+          </div>
+          <div class="showcase-footer">
+            <div>
+              <strong>Brisa do Mar</strong>
+              <span>aquático, sal e algas marinhas</span>
+            </div>
+            <button class="icon-button" type="button" data-product-whatsapp="Brisa do Mar" aria-label="Pedir Brisa do Mar no WhatsApp">+</button>
+          </div>
+        </article>
+
+        <div class="mini-card ingredient-card">
+          <span>〜</span>
+          <p>Cera vegetal, acabamento artesanal e aroma inspirado no oceano.</p>
+        </div>
+
+        <div class="mini-card aroma-card">
+          <span>Top aroma</span>
+          <strong>Brisa Marinha</strong>
+          <small>fresco e aconchegante</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="marquee-section" aria-label="Aromas disponíveis">
+      <div class="marquee marquee-forward">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>Brisa do Mar</span><span>Água do Coco</span><span>Flor de Sal</span><span>Cereja e Avelã</span><span>Verbena</span><span>Algas Marinhas</span><span>Madeira Flutuante</span><span>Orquídea</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>Brisa do Mar</span><span>Água do Coco</span><span>Flor de Sal</span><span>Cereja e Avelã</span><span>Verbena</span><span>Algas Marinhas</span><span>Madeira Flutuante</span><span>Orquídea</span>
+          </div>
+        </div>
+      </div>
+      <div class="marquee marquee-reverse" aria-hidden="true">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>Veganas</span><span>Oceano</span><span>Aconchego</span><span>Artesanal</span><span>Mar</span><span>Presente</span><span>Aromas</span><span>Memória</span>
+          </div>
+          <div class="marquee-group">
+            <span>Veganas</span><span>Oceano</span><span>Aconchego</span><span>Artesanal</span><span>Mar</span><span>Presente</span><span>Aromas</span><span>Memória</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro" id="sobre">
+      <div class="section-heading reveal">
+        <span class="section-kicker">Sobre a Aromar</span>
+        <h2>Mais do que um perfume — é lembrança, mar, lar.</h2>
+      </div>
+
+      <div class="intro-grid">
+        <article class="glass-panel story-card reveal">
+          <p>
+            A Aromar Fragrâncias nasceu da paixão pelo oceano e pelo poder que os aromas têm de nos
+            transportar instantaneamente para os momentos mais especiais. Cada vela é vegana, artesanal
+            e carregada de intenção.
+          </p>
+          <p>
+            Transforme seu espaço em um ambiente aconchegante com fragrâncias que evocam a leveza da
+            brisa, a pureza do sal e a profundidade do mar. 100% artesanais, com envio para todo o Brasil.
+          </p>
+          <a class="text-link" data-whatsapp="Quero saber mais sobre a história e as velas da Aromar Fragrâncias" href="#contato">Conversar com a artesã →</a>
+        </article>
+
+        <div class="stat-grid reveal delay-1">
+          <div class="stat-card tilt-card">
+            <strong data-count="100">0</strong>
+            <span>% veganas</span>
+          </div>
+          <div class="stat-card tilt-card">
+            <strong data-count="100">0</strong>
+            <span>% artesanais</span>
+          </div>
+          <div class="stat-card tilt-card">
+            <strong>Mar</strong>
+            <span>inspiração oceânica</span>
+          </div>
+          <div class="stat-card tilt-card">
+            <strong>Brasil</strong>
+            <span>envio nacional</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section collections" id="colecoes">
+      <div class="section-heading reveal">
+        <span class="section-kicker">Coleções aromáticas</span>
+        <h2>Escolha pela sensação que o mar traz para você.</h2>
+      </div>
+
+      <div class="filter-bar reveal" role="list" aria-label="Filtrar coleção">
+        <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">Todos</button>
+        <button class="filter-chip" type="button" data-filter="oceano" aria-pressed="false">Oceano</button>
+        <button class="filter-chip" type="button" data-filter="presente" aria-pressed="false">Presente</button>
+        <button class="filter-chip" type="button" data-filter="sofisticado" aria-pressed="false">Sofisticado</button>
+        <button class="filter-chip" type="button" data-filter="fresco" aria-pressed="false">Fresco</button>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card tilt-card reveal" data-category="oceano presente" data-product="Brisa do Mar">
+          <div class="product-visual lavender" aria-hidden="true">
+            <i class="product-smoke smoke-one"></i>
+            <i class="product-smoke smoke-two"></i>
+            <div class="real-candle jar-frosted jar-ribbed">
+              <i class="candle-flame"></i>
+              <i class="candle-wick"></i>
+              <i class="wax-surface"></i>
+              <i class="wax-fill"></i>
+              <i class="glass-shine shine-left"></i>
+              <i class="glass-shine shine-right"></i>
+              <i class="candle-label"><b>Brisa</b><small>do Mar</small></i>
+            </div>
+            <i class="product-addon addon-lavender"></i>
+            <i class="product-addon addon-lavender-two"></i>
+          </div>
+          <div class="product-content">
+            <span class="product-tag">Aquática</span>
+            <h3>Brisa do Mar</h3>
+            <p>Sal marinho, algas e brisa oceânica. Para sentir o mar em qualquer ambiente.</p>
+            <div class="note-row"><span>Aquático</span><span>Fresco</span><span>Oceano</span></div>
+            <div class="product-meta"><span>Consultar valores</span><span>Sob encomenda</span></div>
+            <button class="btn-small" type="button" data-product-whatsapp="Brisa do Mar">Pedir no WhatsApp</button>
+          </div>
+        </article>
+
+        <article class="product-card tilt-card reveal delay-1" data-category="sofisticado presente" data-product="Cereja e Avelã">
+          <div class="product-visual amber" aria-hidden="true">
+            <i class="product-smoke smoke-one"></i>
+            <div class="real-candle jar-amber jar-ribbed">
+              <i class="candle-flame"></i>
+              <i class="candle-wick"></i>
+              <i class="wax-surface"></i>
+              <i class="wax-fill"></i>
+              <i class="glass-shine shine-left"></i>
+              <i class="glass-shine shine-right"></i>
+              <i class="candle-label"><b>Cereja</b><small>e Avelã</small></i>
+            </div>
+            <i class="product-addon addon-wood"></i>
+            <i class="product-addon addon-wood second"></i>
+          </div>
+          <div class="product-content">
+            <span class="product-tag">Sofisticada</span>
+            <h3>Cereja e Avelã</h3>
+            <p>Cereja madura, avelã tostada e um toque amadeirado. Um aroma envolvente e marcante.</p>
+            <div class="note-row"><span>Frutado</span><span>Amadeirado</span><span>Premium</span></div>
+            <div class="product-meta"><span>Consultar valores</span><span>Intensidade alta</span></div>
+            <button class="btn-small" type="button" data-product-whatsapp="Cereja e Avelã">Pedir no WhatsApp</button>
+          </div>
+        </article>
+
+        <article class="product-card tilt-card reveal delay-2" data-category="fresco oceano" data-product="Flor de Sal">
+          <div class="product-visual citrus" aria-hidden="true">
+            <i class="product-smoke smoke-one"></i>
+            <div class="real-candle jar-clear jar-rounded">
+              <i class="candle-flame"></i>
+              <i class="candle-wick"></i>
+              <i class="wax-surface"></i>
+              <i class="wax-fill"></i>
+              <i class="glass-shine shine-left"></i>
+              <i class="glass-shine shine-right"></i>
+              <i class="candle-label"><b>Flor</b><small>de Sal</small></i>
+            </div>
+            <i class="product-addon addon-orange"></i>
+            <i class="product-addon addon-leaf"></i>
+          </div>
+          <div class="product-content">
+            <span class="product-tag">Marítima</span>
+            <h3>Flor de Sal</h3>
+            <p>Sal cristalizado, flores brancas e brisa leve. Para renovar o ar com pureza do oceano.</p>
+            <div class="note-row"><span>Salino</span><span>Floral</span><span>Leve</span></div>
+            <div class="product-meta"><span>Consultar valores</span><span>Ambiente diurno</span></div>
+            <button class="btn-small" type="button" data-product-whatsapp="Flor de Sal">Pedir no WhatsApp</button>
+          </div>
+        </article>
+
+        <article class="product-card tilt-card reveal" data-category="presente fresco" data-product="Água do Coco">
+          <div class="product-visual cotton" aria-hidden="true">
+            <i class="product-smoke smoke-two"></i>
+            <div class="real-candle jar-ceramic jar-soft">
+              <i class="candle-flame"></i>
+              <i class="candle-wick"></i>
+              <i class="wax-surface"></i>
+              <i class="wax-fill"></i>
+              <i class="glass-shine shine-left"></i>
+              <i class="glass-shine shine-right"></i>
+              <i class="candle-label"><b>Água</b><small>do Coco</small></i>
+            </div>
+            <i class="product-addon addon-cotton"></i>
+            <i class="product-addon addon-cotton second"></i>
+          </div>
+          <div class="product-content">
+            <span class="product-tag">Tropical</span>
+            <h3>Água do Coco</h3>
+            <p>Coco fresco, baunilha e notas verdes tropicais. Perfeita para presentear com leveza.</p>
+            <div class="note-row"><span>Tropical</span><span>Fresco</span><span>Presente</span></div>
+            <div class="product-meta"><span>Consultar valores</span><span>Boa para presente</span></div>
+            <button class="btn-small" type="button" data-product-whatsapp="Água do Coco">Pedir no WhatsApp</button>
+          </div>
+        </article>
+
+        <article class="product-card tilt-card reveal delay-1" data-category="sofisticado oceano" data-product="Madeira Flutuante">
+          <div class="product-visual cinnamon" aria-hidden="true">
+            <i class="product-smoke smoke-one"></i>
+            <div class="real-candle jar-cinnamon jar-ribbed">
+              <i class="candle-flame"></i>
+              <i class="candle-wick"></i>
+              <i class="wax-surface"></i>
+              <i class="wax-fill"></i>
+              <i class="glass-shine shine-left"></i>
+              <i class="glass-shine shine-right"></i>
+              <i class="candle-label"><b>Madeira</b><small>Flutuante</small></i>
+            </div>
+            <i class="product-addon addon-cinnamon"></i>
+            <i class="product-addon addon-star"></i>
+          </div>
+          <div class="product-content">
+            <span class="product-tag">Profunda</span>
+            <h3>Madeira Flutuante</h3>
+            <p>Madeiras marinhas, musgo e âmbar fundo. A profundidade do oceano em cada queima.</p>
+            <div class="note-row"><span>Amadeirado</span><span>Musgo</span><span>Intenso</span></div>
+            <div class="product-meta"><span>Consultar valores</span><span>Ocasiões especiais</span></div>
+            <button class="btn-small" type="button" data-product-whatsapp="Madeira Flutuante">Pedir no WhatsApp</button>
+          </div>
+        </article>
+
+        <article class="product-card tilt-card reveal delay-2" data-category="oceano fresco" data-product="Verbena Marina">
+          <div class="product-visual tea" aria-hidden="true">
+            <i class="product-smoke smoke-two"></i>
+            <div class="real-candle jar-sage jar-minimal">
+              <i class="candle-flame"></i>
+              <i class="candle-wick"></i>
+              <i class="wax-surface"></i>
+              <i class="wax-fill"></i>
+              <i class="glass-shine shine-left"></i>
+              <i class="glass-shine shine-right"></i>
+              <i class="candle-label"><b>Verbena</b><small>Marina</small></i>
+            </div>
+            <i class="product-addon addon-tea"></i>
+            <i class="product-addon addon-tea second"></i>
+          </div>
+          <div class="product-content">
+            <span class="product-tag">Herbal</span>
+            <h3>Verbena Marina</h3>
+            <p>Verbena, limão verde e maresia. Aroma fresco e limpo para todos os ambientes.</p>
+            <div class="note-row"><span>Herbal</span><span>Cítrico</span><span>Maresia</span></div>
+            <div class="product-meta"><span>Consultar valores</span><span>Ambientes sociais</span></div>
+            <button class="btn-small" type="button" data-product-whatsapp="Verbena Marina">Pedir no WhatsApp</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section purchase-flow" id="compra">
+      <div class="section-heading reveal">
+        <span class="section-kicker">Como comprar</span>
+        <h2>Um caminho simples para levar o mar até você.</h2>
+      </div>
+
+      <div class="flow-grid">
+        <article class="flow-card reveal">
+          <span class="flow-number">01</span>
+          <h3>Escolha o aroma</h3>
+          <p>Navegue pelas coleções ou responda ao quiz para encontrar a fragrância ideal para o seu momento.</p>
+        </article>
+        <article class="flow-card reveal delay-1">
+          <span class="flow-number">02</span>
+          <h3>Combine os detalhes</h3>
+          <p>Fale pelo WhatsApp para conferir valores, tamanhos, embalagem e disponibilidade.</p>
+        </article>
+        <article class="flow-card reveal delay-2">
+          <span class="flow-number">03</span>
+          <h3>Receba com cuidado</h3>
+          <p>Finalize a encomenda e receba sua vela com envio para todo o Brasil, embalada com carinho.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section ritual" id="ritual">
+      <div class="section-heading reveal">
+        <span class="section-kicker">Experiência sensorial</span>
+        <h2>Do aroma à chama: uma viagem ao oceano.</h2>
+      </div>
+
+      <div class="ritual-grid">
+        <article class="ritual-card reveal">
+          <span class="ritual-number">01</span>
+          <h3>Escolha a intenção</h3>
+          <p>Relaxar, perfumar a casa, receber visitas ou presentear alguém com o cheiro do mar.</p>
+        </article>
+        <article class="ritual-card reveal delay-1">
+          <span class="ritual-number">02</span>
+          <h3>Prepare o ambiente</h3>
+          <p>Luz baixa, superfície firme e alguns minutos para a fragrância oceânica se espalhar.</p>
+        </article>
+        <article class="ritual-card reveal delay-2">
+          <span class="ritual-number">03</span>
+          <h3>Viva a pausa</h3>
+          <p>Uma lembrança do mar que muda a energia do espaço e marca o momento com aconchego.</p>
+        </article>
+      </div>
+
+      <div class="sensory-panel reveal">
+        <div class="scent-wheel" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <div>
+          <span class="section-kicker">Assinatura da marca</span>
+          <h3>Uma estética azul, oceânica e acolhedora.</h3>
+          <p>
+            A Aromar carrega a essência do mar em cada detalhe: a cor do oceano profundo, a leveza da
+            brisa, o brilho cristalino da água. Mais do que um perfume — é lembrança, mar, lar.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section quiz" id="quiz">
+      <div class="section-heading reveal">
+        <span class="section-kicker">Quiz de aroma</span>
+        <h2>Descubra qual vela combina com o seu momento.</h2>
+      </div>
+
+      <article class="quiz-card reveal" aria-label="Quiz para escolher aroma ideal">
+        <div class="quiz-progress">
+          <span data-quiz-step-label>Etapa 1 de 5</span>
+          <div class="quiz-bar"><span data-quiz-bar></span></div>
+        </div>
+
+        <div class="quiz-question" data-quiz-question>
+          <span class="quiz-overline">Intenção</span>
+          <h3></h3>
+          <div class="quiz-options" data-quiz-options></div>
+        </div>
+
+        <div class="quiz-result" data-quiz-result hidden aria-live="polite">
+          <span class="quiz-overline">Resultado</span>
+          <h3>Seu ritual aromático está pronto.</h3>
+          <p>Envie suas respostas pelo WhatsApp para receber uma sugestão personalizada de vela, tamanho e opção de presente.</p>
+          <div class="quiz-summary" data-quiz-summary></div>
+          <div class="quiz-result-actions">
+            <a class="btn btn-primary" data-quiz-whatsapp href="#" target="_blank" rel="noopener">Enviar respostas</a>
+            <button class="btn btn-secondary" type="button" data-quiz-restart>Refazer quiz</button>
+          </div>
+        </div>
+
+        <div class="quiz-actions" data-quiz-actions>
+          <button class="btn btn-secondary" type="button" data-quiz-back>Voltar</button>
+          <button class="btn btn-primary" type="button" data-quiz-next>Continuar</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="section care">
+      <div class="section-heading reveal">
+        <span class="section-kicker">Cuidados com a vela</span>
+        <h2>Pequenos detalhes para uma queima mais bonita e segura.</h2>
+      </div>
+
+      <div class="care-grid">
+        <article class="care-card reveal">
+          <span>✂</span>
+          <h3>Apare o pavio</h3>
+          <p>Antes de reacender, deixe o pavio com cerca de 5 mm para uma chama mais estável.</p>
+        </article>
+        <article class="care-card reveal delay-1">
+          <span>◷</span>
+          <h3>Primeira queima</h3>
+          <p>Deixe a superfície derreter de forma uniforme para preservar a beleza da vela.</p>
+        </article>
+        <article class="care-card reveal delay-2">
+          <span>▣</span>
+          <h3>Use com segurança</h3>
+          <p>Mantenha em superfície firme, longe de tecidos, vento forte, crianças, pets e objetos inflamáveis.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section faq">
+      <div class="section-heading reveal">
+        <span class="section-kicker">Dúvidas frequentes</span>
+        <h2>Informações importantes antes de comprar.</h2>
+      </div>
+
+      <div class="accordion reveal">
+        <div class="accordion-item">
+          <button class="accordion-button" type="button" aria-expanded="false">
+            As velas são realmente veganas?
+            <span>+</span>
+          </button>
+          <div class="accordion-content">
+            <p>Sim! Todas as velas da Aromar são feitas com cera 100% vegetal e não utilizam nenhum ingrediente de origem animal. São cruelty-free e produzidas com respeito ao meio ambiente.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-button" type="button" aria-expanded="false">
+            Vocês fazem velas para presente?
+            <span>+</span>
+          </button>
+          <div class="accordion-content">
+            <p>Sim! Trabalhamos com velas avulsas e kits presenteáveis. Fale pelo WhatsApp para montar o kit perfeito — embalagem bonita inclusa.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-button" type="button" aria-expanded="false">
+            Como funciona o envio?
+            <span>+</span>
+          </button>
+          <div class="accordion-content">
+            <p>Fazemos envio para todo o Brasil! As velas são cuidadosamente embaladas para chegar perfeitas até você. Fale pelo WhatsApp para combinar prazo e frete.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-button" type="button" aria-expanded="false">
+            Posso encomendar uma fragrância específica?
+            <span>+</span>
+          </button>
+          <div class="accordion-content">
+            <p>Sim! Entre em contato pelo WhatsApp para conversar sobre aromas personalizados, quantidade e prazo de produção.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contato">
+      <div class="contact-card reveal">
+        <div>
+          <span class="section-kicker">Pedidos e encomendas</span>
+          <h2>Vamos encontrar a fragrância ideal para o seu momento?</h2>
+          <p>
+            Fale pelo WhatsApp para consultar aromas disponíveis, valores, kits, prazos e opções para presente.
+            Enviamos para todo o Brasil.
+          </p>
+          <ul class="contact-list" aria-label="Informações do atendimento">
+            <li>Sugestão personalizada de aroma</li>
+            <li>Kits presenteáveis com embalagem especial</li>
+            <li>Envio para todo o Brasil</li>
+          </ul>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary magnetic" data-whatsapp="Olá! Vim pelo site e quero conhecer as velas da Aromar Fragrâncias." href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+          <a class="btn btn-secondary magnetic" href="https://instagram.com/aromar_fragrancias" target="_blank" rel="noopener">Ver Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a class="floating-whatsapp" data-whatsapp="Olá! Vim pelo site e gostaria de fazer um pedido de vela aromática." href="#" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
+    <span>WhatsApp</span>
+    <strong>↗</strong>
+  </a>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Aromar Fragrâncias. Velas aromáticas veganas inspiradas no oceano.</p>
+    <a href="#inicio">Voltar ao topo ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
